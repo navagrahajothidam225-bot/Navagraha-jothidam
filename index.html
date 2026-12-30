@@ -144,20 +144,41 @@
         <h2 class="text-sm font-extrabold text-rose-900 mb-3 border-b pb-1">1. பிறப்பு & இட விவரங்கள்</h2>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
           <div><label class="font-bold block mb-1">பெயர்</label><input id="inName" type="text" value="" placeholder="பெயர் உள்ளிடவும்" class="w-full border rounded px-2 py-1.5" /></div>
-        <div>
-  <label class="font-bold block mb-1">பிறந்த தேதி</label>
-  <div class="grid grid-cols-3 gap-2">
-    <select id="birthDay" class="border rounded px-2 py-1.5">
-      <option value="">நாள்</option>
+ <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+  <div>
+    <label class="font-bold block mb-1">பிறந்த தேதி</label>
+    <div class="grid grid-cols-3 gap-2">
+      <select id="birthDay" class="border rounded px-2 py-1.5">
+        <option value="">நாள்</option>
+      </select>
+      <select id="birthMonth" class="border rounded px-2 py-1.5">
+        <option value="">மாதம்</option>
+      </select>
+      <select id="birthYear" class="border rounded px-2 py-1.5">
+        <option value="">வருடம்</option>
+      </select>
+    </div>
+  </div>
+</div>
+
+<div class="grid grid-cols-3 gap-1">
+  <label class="font-bold block mb-1">பிறந்த நேரம் (மணி 0-23 : நிமிடம் : வினாடி)</label>
+  <div class="grid grid-cols-3 gap-1 my-2">
+    <select id="birthHour" class="border rounded px-1.5 py-1.5">
+      <option value="">மணி</option>
     </select>
-    <select id="birthMonth" class="border rounded px-2 py-1.5">
-      <option value="">மாதம்</option>
+    <select id="birthMinute" class="border rounded px-1.5 py-1.5">
+      <option value="">நிமி</option>
     </select>
-    <select id="birthYear" class="border rounded px-2 py-1.5">
-      <option value="">வருடம்</option>
+    <select id="birthSecond" class="border rounded px-1.5 py-1.5">
+      <option value="">வினாடி</option>
     </select>
   </div>
 </div>
+
+<input type="hidden" id="inDay">
+<input type="hidden" id="inMonth">
+<input type="hidden" id="inYear">
             <div class="grid grid-cols-3 gap-1">
               <input id="inDay" type="number" min="1" max="31" value="" placeholder="நாள்" class="w-full border rounded px-1.5 py-1.5 text-center" />
               <input id="inMonth" type="number" min="1" max="12" value="" placeholder="மாதம்" class="w-full border rounded px-1.5 py-1.5 text-center" />
